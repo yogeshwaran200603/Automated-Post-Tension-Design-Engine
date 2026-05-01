@@ -1,0 +1,11 @@
+# Runtime dependencies
+ram_concept_api>=8.0
+pandas>=2.0
+
+# Development / testing (optional — install with pip install -e ".[dev]")
+pytest>=7.0
+pytest-mock>=3.0
+
+# Linting (CI)
+ruff>=0.4
+mypy>=1.8

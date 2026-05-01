@@ -1,0 +1,8 @@
+ram_concept_api>=8.0
+pandas>=2.0
+
+[dev]
+pytest>=7.0
+pytest-mock>=3.0
+ruff>=0.4
+mypy>=1.8

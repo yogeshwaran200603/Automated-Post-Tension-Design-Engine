@@ -1,0 +1,2 @@
+[console_scripts]
+ram-concept-tendon-optimizer = ram_concept_tendon_optimizer.main:main
